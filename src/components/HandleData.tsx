@@ -5,7 +5,10 @@ type HandleDataProps={
 }
 
 export default function HandleData({data}:HandleDataProps) {
-    const links:SocialNetwork[]=JSON.parse(data.links).filter((link:SocialNetwork)=>link.enabled)
+    const links: SocialNetwork[] = data?.links 
+    ? JSON.parse(data.links).filter((link: SocialNetwork) => link.enabled) 
+    : []
+
   return (
     <div className="space-y-6 text-white">
         <p className="text-5xl text-center font-black">
