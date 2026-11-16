@@ -10,8 +10,8 @@ export default function ProfileView() {
     const data:User=queryClient.getQueryData(['user'])!
 
     const {register,handleSubmit,formState:{errors}}=useForm<ProfileForm>({defaultValues:{
-        handle:data.handle,
-        description:data.description
+        handle:data?.handle,
+        description:data?.description
     }})
 
     const updateProfileMutation=useMutation({
