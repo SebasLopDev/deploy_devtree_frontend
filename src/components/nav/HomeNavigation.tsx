@@ -15,9 +15,7 @@ export default function HomeNavigation() {
                 to='/auth/register'
             >Registrarse</Link>
             
-            <a href="https://deploy-devtree-backend-jk5l.onrender.com/docs/" 
-                target="_blank" 
-                rel="noopener noreferrer" className='inline-block text-green-400 px-3 py-2.5 text-xs border border-green rounded-lg font-semibold cursor-pointer'>Swagger</a>
+           
         </nav>
     
     </>
